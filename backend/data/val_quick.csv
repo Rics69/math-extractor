@@ -1,0 +1,201 @@
+text,label
+"$\int_0^1 u^5 \, du = 1/(5+1)$.",FORMULA
+$f(t) = 1t^2 + 7t + 7$.,FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"$\int_0^1 x^6 \, dx = 1/(6+1)$.",FORMULA
+$f(x) = 8x^2 + 3x + 2$.,FORMULA
+$f(z) = 3z^2 + 1z + 1$.,FORMULA
+"$\int_0^1 z^3 \, dz = 1/(3+1)$.",FORMULA
+$f(u) = 7u^2 + 4u + 6$.,FORMULA
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+$\lim_{u\to0} \frac{\sin u}{u} = 1$.,FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$\lim_{x\to0} \frac{\sin x}{x} = 1$.,FORMULA
+$\lim_{x\to0} \frac{\sin x}{x} = 1$.,FORMULA
+$x^2 + y^2 = 1$ and $z - y = 0$.,FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+$\lim_{t\to0} \frac{\sin t}{t} = 1$.,FORMULA
+"$\int_0^1 t^2 \, dt = 1/(2+1)$.",FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$x^2 + y^2 = 1$ and $z - y = 0$.,FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$f(z) = 2z^2 + 1z + 2$.,FORMULA
+$f(x) = 3x^2 + 9x + 1$.,FORMULA
+$f(u) = 1u^2 + 1u + 7$.,FORMULA
+"$\int_0^1 z^3 \, dz = 1/(3+1)$.",FORMULA
+"$\int_0^1 u^2 \, du = 1/(2+1)$.",FORMULA
+$\|t\|_2 = \sqrt{t_1^2 + t_2^2 + \cdots + t_n^2}$.,FORMULA
+$x^2 + y^2 = 1$ and $x - y = 0$.,FORMULA
+$f(x) = 5x^2 + 10x + 6$.,FORMULA
+$\|x\|_2 = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$.,FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+$\lim_{x\to0} \frac{\sin x}{x} = 1$.,FORMULA
+"$\int_0^1 t^5 \, dt = 1/(5+1)$.",FORMULA
+$x^2 + y^2 = 1$ and $x - y = 0$.,FORMULA
+$\lim_{x\to0} \frac{\sin x}{x} = 1$.,FORMULA
+$\lim_{x\to0} \frac{\sin x}{x} = 1$.,FORMULA
+$x^2 + y^2 = 1$ and $u - y = 0$.,FORMULA
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+$x^2 + y^2 = 1$ and $x - y = 0$.,FORMULA
+$f(t) = 1t^2 + 10t + 0$.,FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+"$\int_0^1 t^2 \, dt = 1/(2+1)$.",FORMULA
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+"$\int_0^1 u^6 \, du = 1/(6+1)$.",FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+$\|t\|_2 = \sqrt{t_1^2 + t_2^2 + \cdots + t_n^2}$.,FORMULA
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+Section 228 summarizes background on differential equations and notation.,OTHER
+"In 1918, David Hilbert introduced a method for graph sparsification.",OTHER
+"Related work includes arXiv:1608.00497. In 2016, this line of work improved results on differential equations.",OTHER
+"Related work includes arXiv:1606.06581. In 2016, this line of work improved results on functional analysis.",OTHER
+"Related work includes arXiv:0908.4016. In 2009, this line of work improved results on functional analysis.",OTHER
+Section 347 summarizes background on stochastic optimization and notation.,OTHER
+"Related work includes arXiv:1811.04607. In 2018, this line of work improved results on algebraic topology.",OTHER
+"In 1996, Terence Tao introduced a method for functional analysis.",OTHER
+"Related work includes arXiv:0910.2271. In 2009, this line of work improved results on graph sparsification.",OTHER
+"In 1992, Bernhard Riemann introduced a method for functional analysis.",OTHER
+"Related work includes arXiv:1808.05578. In 2018, this line of work improved results on functional analysis.",OTHER
+Appendix A lists implementation details and preprocessing decisions.,OTHER
+"Related work includes arXiv:1807.01064. In 2018, this line of work improved results on differential equations.",OTHER
+Appendix C lists implementation details and preprocessing decisions.,OTHER
+"Related work includes arXiv:1009.1174. In 2010, this line of work improved results on functional analysis.",OTHER
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"In 1852, Sofia Kovalevskaya introduced a method for measure concentration.",OTHER
+"Related work includes arXiv:1610.04937. In 2016, this line of work improved results on differential equations.",OTHER
+"Related work includes arXiv:1607.05494. In 2016, this line of work improved results on differential equations.",OTHER
+"Related work includes arXiv:1603.04606. In 2016, this line of work improved results on stochastic optimization.",OTHER
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"Related work includes arXiv:1104.2818. In 2011, this line of work improved results on functional analysis.",OTHER
+"In 1901, Bernhard Riemann introduced a method for graph sparsification.",OTHER
+"Related work includes arXiv:1511.07729. In 2015, this line of work improved results on functional analysis.",OTHER
+"Related work includes arXiv:1601.08031. In 2016, this line of work improved results on graph sparsification.",OTHER
+"Related work includes arXiv:1808.00460. In 2018, this line of work improved results on differential equations.",OTHER
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+Appendix C lists implementation details and preprocessing decisions.,OTHER
+"Related work includes arXiv:1509.07276. In 2015, this line of work improved results on stochastic optimization.",OTHER
+Section 187 summarizes background on stochastic optimization and notation.,OTHER
+"Related work includes arXiv:1607.00945. In 2016, this line of work improved results on graph sparsification.",OTHER
+"Related work includes arXiv:1302.5671. In 2013, this line of work improved results on graph sparsification.",OTHER
+"Related work includes arXiv:1904.02231. In 2019, this line of work improved results on graph sparsification.",OTHER
+We follow the terminology from Terence Tao (1913) throughout this paper.,OTHER
+Appendix C lists implementation details and preprocessing decisions.,OTHER
+"Related work includes arXiv:1909.10419. In 2019, this line of work improved results on measure concentration.",OTHER
+We follow the terminology from Terence Tao (1855) throughout this paper.,OTHER
+"Related work includes arXiv:1601.07629. In 2016, this line of work improved results on stochastic optimization.",OTHER
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+Section 479 summarizes background on measure concentration and notation.,OTHER
+"Related work includes arXiv:1809.09819. In 2018, this line of work improved results on algebraic topology.",OTHER
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"In 1951, Maryam Mirzakhani introduced a method for measure concentration.",OTHER
+"In 2003, Maryam Mirzakhani introduced a method for functional analysis.",OTHER
+Appendix A lists implementation details and preprocessing decisions.,OTHER
+"In 2023, Maryam Mirzakhani introduced a method for stochastic optimization.",OTHER
+"In 1966, Maryam Mirzakhani introduced a method for measure concentration.",OTHER
+"Related work includes arXiv:1810.04190. In 2018, this line of work improved results on functional analysis.",OTHER
+We follow the terminology from Terence Tao (1999) throughout this paper.,OTHER
+"Related work includes arXiv:1112.4523. In 2011, this line of work improved results on measure concentration.",OTHER
+"Proof. Let a symmetric matrix A be fixed. By Jensen's inequality, we obtain the bound is optimal up to constants. Hence proved.",PROOF
+"Proof. Let a finite group G be fixed. By the triangle inequality, we obtain the solution is unique. Hence proved.",PROOF
+"Proof. Applying induction on t, the base case is immediate and the step yields A has only real eigenvalues.",PROOF
+"Proof. Using the estimate $f(x+h)-f(x)=f'(x)h+o(h)$, we conclude the sequence converges.",PROOF
+"Proof. Let a measurable function f be fixed. By Jensen's inequality, we obtain the estimator is unbiased. Hence proved.",PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the bound is optimal up to constants.",PROOF
+"Proof. We argue by contradiction: assume the graph is connected. This implies the solution is unique, impossible.",PROOF
+Demonstration. Combine Lemma 337 with Theorem 338 to obtain f has a fixed point.,PROOF
+Demonstration. Combine Lemma 652 with Theorem 653 to obtain the estimator is unbiased.,PROOF
+"Proof. Applying induction on z, the base case is immediate and the step yields the estimator is unbiased.",PROOF
+"Proof. Applying induction on t, the base case is immediate and the step yields the solution is unique.",PROOF
+"Proof. Applying induction on u, the base case is immediate and the step yields the bound is optimal up to constants.",PROOF
+"Proof. Applying induction on z, the base case is immediate and the step yields f has a fixed point.",PROOF
+Demonstration. Combine Lemma 697 with Theorem 698 to obtain A has only real eigenvalues.,PROOF
+Demonstration. Combine Lemma 436 with Theorem 437 to obtain A has only real eigenvalues.,PROOF
+"Proof. Let a random variable X be fixed. By spectral decomposition, we obtain the sequence converges. Hence proved.",PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the sequence converges.",PROOF
+Demonstration. Combine Lemma 693 with Theorem 694 to obtain the sequence converges.,PROOF
+Demonstration. Combine Lemma 173 with Theorem 174 to obtain f has a fixed point.,PROOF
+"Proof. Let a finite group G be fixed. By Holder's inequality, we obtain the estimator is unbiased. Hence proved.",PROOF
+"Proof. Applying induction on u, the base case is immediate and the step yields the sequence converges.",PROOF
+"Proof. Using the estimate $\\sum_{k=1}^n a_k b_k \\leq (\\sum a_k^2)^{1/2}(\\sum b_k^2)^{1/2}$, we conclude the sequence converges.",PROOF
+"Proof. Let a symmetric matrix A be fixed. By the triangle inequality, we obtain the solution is unique. Hence proved.",PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the bound is optimal up to constants.",PROOF
+"Proof. Applying induction on x, the base case is immediate and the step yields f has a fixed point.",PROOF
+"Proof. We argue by contradiction: assume the domain is compact. This implies the bound is optimal up to constants, impossible.",PROOF
+"Proof. We argue by contradiction: assume A is invertible. This implies the bound is optimal up to constants, impossible.",PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the estimator is unbiased.",PROOF
+"Proof. Let a sequence (a_n) be fixed. By Fubini's theorem, we obtain the solution is unique. Hence proved.",PROOF
+Demonstration. Combine Lemma 96 with Theorem 97 to obtain the estimator is unbiased.,PROOF
+"Proof. Let a sequence (a_n) be fixed. By Holder's inequality, we obtain A has only real eigenvalues. Hence proved.",PROOF
+"Proof. Applying induction on x, the base case is immediate and the step yields the sequence converges.",PROOF
+Demonstration. Combine Lemma 324 with Theorem 325 to obtain the solution is unique.,PROOF
+Demonstration. Combine Lemma 479 with Theorem 480 to obtain the solution is unique.,PROOF
+"Proof. Let a compact metric space X be fixed. By spectral decomposition, we obtain f has a fixed point. Hence proved.",PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the bound is optimal up to constants.",PROOF
+"Proof. We argue by contradiction: assume the series converges absolutely. This implies the bound is optimal up to constants, impossible.",PROOF
+"Proof. Applying induction on x, the base case is immediate and the step yields the solution is unique.",PROOF
+Demonstration. Combine Lemma 14 with Theorem 15 to obtain the sequence converges.,PROOF
+"Proof. Let a Hilbert space H be fixed. By Fubini's theorem, we obtain the bound is optimal up to constants. Hence proved.",PROOF
+"Proof. Let a random variable X be fixed. By compactness and continuity, we obtain A has only real eigenvalues. Hence proved.",PROOF
+"Proof. Let a Hilbert space H be fixed. By spectral decomposition, we obtain the solution is unique. Hence proved.",PROOF
+"Proof. Let a finite group G be fixed. By compactness and continuity, we obtain the sequence converges. Hence proved.",PROOF
+"Proof. Let a Hilbert space H be fixed. By Fubini's theorem, we obtain the bound is optimal up to constants. Hence proved.",PROOF
+"Proof. We argue by contradiction: assume the series converges absolutely. This implies the estimator is unbiased, impossible.",PROOF
+Demonstration. Combine Lemma 127 with Theorem 128 to obtain A has only real eigenvalues.,PROOF
+"Proof. Using the estimate $f(x+h)-f(x)=f'(x)h+o(h)$, we conclude the sequence converges.",PROOF
+"Proof. We argue by contradiction: assume the domain is compact. This implies the sequence converges, impossible.",PROOF
+Demonstration. Combine Lemma 9 with Theorem 10 to obtain the bound is optimal up to constants.,PROOF
+"Proof. Let a sequence (a_n) be fixed. By Fubini's theorem, we obtain f has a fixed point. Hence proved.",PROOF
+"Lemma 626. Assume f is continuous on [a,b]. Then A has only real eigenvalues.",THEOREM
+Lemma 482. Assume the series converges absolutely. Then A has only real eigenvalues.,THEOREM
+Theorem 233. Let a measurable function f be non-empty and bounded. Then the estimator is unbiased.,THEOREM
+Theorem 427. Let a random variable X be Lipschitz continuous. Then the estimator is unbiased.,THEOREM
+Lemma 27. Assume A is invertible. Then f has a fixed point.,THEOREM
+"Proposition 510. For every a finite group G, we have the sequence converges.",THEOREM
+"Corollary 344. Under the hypotheses of Theorem 343, the solution is unique.",THEOREM
+Lemma 555. Assume A is invertible. Then A has only real eigenvalues.,THEOREM
+"Result 164. If the series converges absolutely, then the bound is optimal up to constants.",THEOREM
+"Proposition 299. For every a symmetric matrix A, we have f has a fixed point.",THEOREM
+Theorem 600. Let a symmetric matrix A be Lipschitz continuous. Then the solution is unique.,THEOREM
+"Proposition 145. For every a random variable X, we have A has only real eigenvalues.",THEOREM
+Theorem 582. Let a sequence (a_n) be non-empty and bounded. Then the bound is optimal up to constants.,THEOREM
+Theorem 474. Let a finite group G be non-empty and bounded. Then f has a fixed point.,THEOREM
+"Result 516. If the domain is compact, then f has a fixed point.",THEOREM
+Theorem 477. Let a compact metric space X be non-empty and bounded. Then the bound is optimal up to constants.,THEOREM
+"Corollary 547. Under the hypotheses of Theorem 546, A has only real eigenvalues.",THEOREM
+"Proposition 580. For every a Hilbert space H, we have the solution is unique.",THEOREM
+"Result 337. If the sequence is Cauchy, then the estimator is unbiased.",THEOREM
+"Proposition 683. For every a symmetric matrix A, we have the estimator is unbiased.",THEOREM
+"Result 268. If the sequence is Cauchy, then the solution is unique.",THEOREM
+"Theorem 168. Let a finite group G be integrable on [0,1]. Then the estimator is unbiased.",THEOREM
+"Proposition 146. For every a sequence (a_n), we have A has only real eigenvalues.",THEOREM
+Lemma 511. Assume the sequence is Cauchy. Then the solution is unique.,THEOREM
+"Theorem 631. Let a random variable X be integrable on [0,1]. Then A has only real eigenvalues.",THEOREM
+Lemma 407. Assume A is invertible. Then A has only real eigenvalues.,THEOREM
+"Proposition 3. For every a compact metric space X, we have f has a fixed point.",THEOREM
+Lemma 667. Assume the sequence is Cauchy. Then the estimator is unbiased.,THEOREM
+Theorem 401. Let a finite group G be positive semidefinite. Then the sequence converges.,THEOREM
+"Corollary 44. Under the hypotheses of Theorem 43, f has a fixed point.",THEOREM
+"Corollary 330. Under the hypotheses of Theorem 329, the bound is optimal up to constants.",THEOREM
+"Proposition 119. For every a compact metric space X, we have f has a fixed point.",THEOREM
+"Result 136. If the graph is connected, then the estimator is unbiased.",THEOREM
+"Proposition 360. For every a Hilbert space H, we have the estimator is unbiased.",THEOREM
+"Result 458. If the graph is connected, then the bound is optimal up to constants.",THEOREM
+Theorem 258. Let a Hilbert space H be positive semidefinite. Then A has only real eigenvalues.,THEOREM
+Lemma 355. Assume the graph is connected. Then the estimator is unbiased.,THEOREM
+Theorem 257. Let a Hilbert space H be non-empty and bounded. Then f has a fixed point.,THEOREM
+"Proposition 22. For every a measurable function f, we have the bound is optimal up to constants.",THEOREM
+"Proposition 446. For every a random variable X, we have the solution is unique.",THEOREM
+"Result 365. If f is continuous on [a,b], then the sequence converges.",THEOREM
+Theorem 646. Let a measurable function f be sigma-finite. Then the solution is unique.,THEOREM
+Theorem 404. Let a sequence (a_n) be sigma-finite. Then the solution is unique.,THEOREM
+"Theorem 569. Let a measurable function f be integrable on [0,1]. Then the sequence converges.",THEOREM
+Lemma 425. Assume A is invertible. Then f has a fixed point.,THEOREM
+Theorem 424. Let a finite group G be non-empty and bounded. Then the bound is optimal up to constants.,THEOREM
+Lemma 205. Assume the series converges absolutely. Then the solution is unique.,THEOREM
+Lemma 118. Assume the series converges absolutely. Then A has only real eigenvalues.,THEOREM
+"Corollary 48. Under the hypotheses of Theorem 47, the bound is optimal up to constants.",THEOREM
+Lemma 87. Assume A is invertible. Then the solution is unique.,THEOREM

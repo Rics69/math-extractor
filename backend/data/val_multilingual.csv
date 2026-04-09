@@ -1,0 +1,193 @@
+text,label
+Theorem 53. Let a symmetric matrix A be complete. Then f has a fixed point.,THEOREM
+Раздел 286 содержит обозначения и обзор по теме функционального анализа.,OTHER
+"Лемма 84. Предположим, что ряд сходится абсолютно. Тогда матрица A имеет только вещественные собственные значения.",THEOREM
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"Доказательство. Рассуждая от противного, предположим, что f непрерывна на [a,b]. Тогда f имеет неподвижную точку, что невозможно.",PROOF
+"Доказательство. Зафиксируем симметричной матрицы A. Используя спектральное разложение, получаем последовательность сходится.",PROOF
+"Следствие 166. При условиях Теоремы 165 верно, что f имеет неподвижную точку.",THEOREM
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+"Доказательство. Зафиксируем случайной величины X. Используя теорема Фубини, получаем оценка является несмещенной.",PROOF
+We follow the terminology from David Hilbert (1968) throughout this paper.,OTHER
+В 1864 году Марьям Мирзахани предложил метод для задачи в области разреживания графов.,OTHER
+"Proposition 163. For every a random variable X, we have f has a fixed point.",THEOREM
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+Предложение 314. Для всякого измеримой функции f выполнено: последовательность сходится.,THEOREM
+"Следствие 56. При условиях Теоремы 55 верно, что оценка оптимальна с точностью до констант.",THEOREM
+"Лемма 284. Предположим, что последовательность фундаментальна. Тогда оценка оптимальна с точностью до констант.",THEOREM
+$x^2 + y^2 = 1$ and $u - y = 0$.,FORMULA
+"Получаем равенство $\int_0^1 t^2 \, dt = 1/(2+1)$.",FORMULA
+$\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+Lemma 199. Assume A is invertible. Then A has only real eigenvalues.,THEOREM
+$f(z) = 7z^2 + 7z + 1$.,FORMULA
+Предложение 146. Для всякого последовательности (a_n) выполнено: матрица A имеет только вещественные собственные значения.,THEOREM
+Доказательство. Применим индукцию по t; шаг индукции дает оценка оптимальна с точностью до констант.,PROOF
+"Proof. Applying induction on x, the base case is immediate and the step yields A has only real eigenvalues.",PROOF
+"Положим $A = (a_{ij})_{i,j=1}^n$ и $\det(A) = \prod_i \lambda_i$.",FORMULA
+"Обоснование. Совместив Лемму 53 и Теорему 54, получаем последовательность сходится.",PROOF
+"Lemma 45. Assume f is continuous on [a,b]. Then the estimator is unbiased.",THEOREM
+Раздел 130 содержит обозначения и обзор по теме функционального анализа.,OTHER
+Раздел 76 содержит обозначения и обзор по теме функционального анализа.,OTHER
+Теорема 280. Пусть конечного графа G положительно полуопределено. Тогда решение единственно.,THEOREM
+"Доказательство. Рассуждая от противного, предположим, что область компактна. Тогда решение единственно, что невозможно.",PROOF
+$f(u) = 5u^2 + 10u + 10$.,FORMULA
+We follow the terminology from Maryam Mirzakhani (1851) throughout this paper.,OTHER
+В статье используется терминология из работы Софья Ковалевская (1880).,OTHER
+"Proposition 129. For every a symmetric matrix A, we have f has a fixed point.",THEOREM
+"Доказательство. Рассуждая от противного, предположим, что f непрерывна на [a,b]. Тогда оценка является несмещенной, что невозможно.",PROOF
+Ключевая формула: $f(z) = 4z^2 + 3z + 7$.,FORMULA
+Demonstration. Combine Lemma 286 with Theorem 287 to obtain the solution is unique.,PROOF
+"Получаем равенство $\int_0^1 x^3 \, dx = 1/(3+1)$.",FORMULA
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"Proof. Using the estimate $f(x+h)-f(x)=f'(x)h+o(h)$, we conclude the bound is optimal up to constants.",PROOF
+Appendix A lists implementation details and preprocessing decisions.,OTHER
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+We follow the terminology from Terence Tao (1929) throughout this paper.,OTHER
+$f(x) = 3x^2 + 6x + 1$.,FORMULA
+"Лемма 282. Предположим, что матрица A обратима. Тогда последовательность сходится.",THEOREM
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+$\|x\|_2 = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$.,FORMULA
+"Proof. Applying induction on z, the base case is immediate and the step yields A has only real eigenvalues.",PROOF
+Lemma 271. Assume A is invertible. Then the bound is optimal up to constants.,THEOREM
+В статье используется терминология из работы Андрей Колмогоров (1871).,OTHER
+Appendix B lists implementation details and preprocessing decisions.,OTHER
+"Proof. Applying induction on x, the base case is immediate and the step yields f has a fixed point.",PROOF
+Предложение 190. Для всякого измеримой функции f выполнено: оценка оптимальна с точностью до констант.,THEOREM
+"Положим $A = (a_{ij})_{i,j=1}^n$ и $\det(A) = \prod_i \lambda_i$.",FORMULA
+"Proposition 277. For every a symmetric matrix A, we have the bound is optimal up to constants.",THEOREM
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+Раздел 98 содержит обозначения и обзор по теме стохастической оптимизации.,OTHER
+"Доказательство. Зафиксируем симметричной матрицы A. Используя спектральное разложение, получаем оценка является несмещенной.",PROOF
+"Следствие 288. При условиях Теоремы 287 верно, что f имеет неподвижную точку.",THEOREM
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the sequence converges.",PROOF
+"Proof. Let a Hilbert space H be fixed. By Jensen's inequality, we obtain f has a fixed point. Hence proved.",PROOF
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+Demonstration. Combine Lemma 314 with Theorem 315 to obtain f has a fixed point.,PROOF
+"Proof. Using the estimate $f(x+h)-f(x)=f'(x)h+o(h)$, we conclude f has a fixed point.",PROOF
+Demonstration. Combine Lemma 120 with Theorem 121 to obtain the bound is optimal up to constants.,PROOF
+"Положим $A = (a_{ij})_{i,j=1}^n$ и $\det(A) = \prod_i \lambda_i$.",FORMULA
+Lemma 201. Assume the graph is connected. Then the solution is unique.,THEOREM
+"In 1992, Sofia Kovalevskaya introduced a method for graph sparsification.",OTHER
+Предел имеет вид $\lim_{t\to0} \frac{\sin t}{t} = 1$.,FORMULA
+Предел имеет вид $\lim_{u\to0} \frac{\sin u}{u} = 1$.,FORMULA
+"Лемма 120. Предположим, что f непрерывна на [a,b]. Тогда оценка является несмещенной.",THEOREM
+Теорема 124. Пусть случайной величины X σ-конечно. Тогда матрица A имеет только вещественные собственные значения.,THEOREM
+Section 143 summarizes background on measure concentration and notation.,OTHER
+Theorem 147. Let a sequence (a_n) be positive semidefinite. Then the bound is optimal up to constants.,THEOREM
+Section 155 summarizes background on differential equations and notation.,OTHER
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"Обоснование. Совместив Лемму 75 и Теорему 76, получаем решение единственно.",PROOF
+"Получаем равенство $\int_0^1 z^5 \, dz = 1/(5+1)$.",FORMULA
+"Лемма 72. Предположим, что матрица A обратима. Тогда последовательность сходится.",THEOREM
+В 1873 году Давид Гильберт предложил метод для задачи в области разреживания графов.,OTHER
+Theorem 215. Let a random variable X be complete. Then A has only real eigenvalues.,THEOREM
+"Получаем равенство $\int_0^1 t^4 \, dt = 1/(4+1)$.",FORMULA
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+"Proof. Applying induction on z, the base case is immediate and the step yields f has a fixed point.",PROOF
+"Result 19. If the series converges absolutely, then the solution is unique.",THEOREM
+We follow the terminology from Sofia Kovalevskaya (2019) throughout this paper.,OTHER
+"Corollary 281. Under the hypotheses of Theorem 280, the estimator is unbiased.",THEOREM
+В статье используется терминология из работы Марьям Мирзахани (1907).,OTHER
+Теорема 140. Пусть гильбертова пространства H положительно полуопределено. Тогда матрица A имеет только вещественные собственные значения.,THEOREM
+"Получаем равенство $\int_0^1 z^3 \, dz = 1/(3+1)$.",FORMULA
+Section 221 summarizes background on graph sparsification and notation.,OTHER
+В 2024 году Марьям Мирзахани предложил метод для задачи в области алгебраической топологии.,OTHER
+Доказательство. Применим индукцию по z; шаг индукции дает последовательность сходится.,PROOF
+Предложение 94. Для всякого случайной величины X выполнено: f имеет неподвижную точку.,THEOREM
+$x^2 + y^2 = 1$ and $z - y = 0$.,FORMULA
+"Proposition 209. For every a random variable X, we have f has a fixed point.",THEOREM
+"Доказательство. Рассуждая от противного, предположим, что область компактна. Тогда решение единственно, что невозможно.",PROOF
+"Доказательство. Зафиксируем последовательности (a_n). Используя неравенство Йенсена, получаем оценка является несмещенной.",PROOF
+Demonstration. Combine Lemma 28 with Theorem 29 to obtain the sequence converges.,PROOF
+We follow the terminology from Sofia Kovalevskaya (2013) throughout this paper.,OTHER
+"Лемма 52. Предположим, что область компактна. Тогда последовательность сходится.",THEOREM
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+$\lim_{t\to0} \frac{\sin t}{t} = 1$.,FORMULA
+Section 27 summarizes background on differential equations and notation.,OTHER
+Теорема 286. Пусть гильбертова пространства H положительно полуопределено. Тогда f имеет неподвижную точку.,THEOREM
+"Proof. Let a compact metric space X be fixed. By Holder's inequality, we obtain the bound is optimal up to constants. Hence proved.",PROOF
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+"Corollary 133. Under the hypotheses of Theorem 132, the estimator is unbiased.",THEOREM
+Предложение 294. Для всякого последовательности (a_n) выполнено: оценка оптимальна с точностью до констант.,THEOREM
+"Proof. Let a sequence (a_n) be fixed. By compactness and continuity, we obtain f has a fixed point. Hence proved.",PROOF
+"Доказательство. Рассуждая от противного, предположим, что последовательность фундаментальна. Тогда решение единственно, что невозможно.",PROOF
+"Proposition 275. For every a symmetric matrix A, we have f has a fixed point.",THEOREM
+We follow the terminology from Sofia Kovalevskaya (1950) throughout this paper.,OTHER
+"Доказательство. Зафиксируем конечного графа G. Используя теорема Фубини, получаем решение единственно.",PROOF
+"In 1853, Maryam Mirzakhani introduced a method for differential equations.",OTHER
+"Proposition 207. For every a finite group G, we have the estimator is unbiased.",THEOREM
+"Proof. We argue by contradiction: assume the graph is connected. This implies the sequence converges, impossible.",PROOF
+"Утверждение 96. Если область компактна, то оценка оптимальна с точностью до констант.",THEOREM
+"Corollary 57. Under the hypotheses of Theorem 56, the solution is unique.",THEOREM
+Section 229 summarizes background on algebraic topology and notation.,OTHER
+Lemma 23. Assume the sequence is Cauchy. Then the sequence converges.,THEOREM
+Норма задается как $\|u\|_2 = \sqrt{u_1^2 + u_2^2 + \cdots + u_n^2}$.,FORMULA
+Рассмотрим систему $x^2 + y^2 = 1$ и $u - y = 0$.,FORMULA
+В 1947 году Теренс Тао предложил метод для задачи в области алгебраической топологии.,OTHER
+"Доказательство. Из оценки $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$ следует, что решение единственно.",PROOF
+$\lim_{t\to0} \frac{\sin t}{t} = 1$.,FORMULA
+Приложение B содержит детали реализации и предобработки.,OTHER
+Lemma 177. Assume the sequence is Cauchy. Then A has only real eigenvalues.,THEOREM
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"Proof. We argue by contradiction: assume the graph is connected. This implies the bound is optimal up to constants, impossible.",PROOF
+Demonstration. Combine Lemma 70 with Theorem 71 to obtain the sequence converges.,PROOF
+We follow the terminology from Bernhard Riemann (1959) throughout this paper.,OTHER
+Demonstration. Combine Lemma 312 with Theorem 313 to obtain f has a fixed point.,PROOF
+"Получаем равенство $\int_0^1 z^4 \, dz = 1/(4+1)$.",FORMULA
+Раздел 274 содержит обозначения и обзор по теме концентрации меры.,OTHER
+"Proof. Using the estimate $\\sum_{k=1}^n a_k b_k \\leq (\\sum a_k^2)^{1/2}(\\sum b_k^2)^{1/2}$, we conclude the sequence converges.",PROOF
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+Доказательство. Применим индукцию по t; шаг индукции дает оценка оптимальна с точностью до констант.,PROOF
+"Доказательство. Из оценки $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$ следует, что оценка является несмещенной.",PROOF
+Предел имеет вид $\lim_{z\to0} \frac{\sin z}{z} = 1$.,FORMULA
+Demonstration. Combine Lemma 98 with Theorem 99 to obtain the sequence converges.,PROOF
+"Proof. Using the estimate $\\|x-y\\| \\leq \\|x-z\\| + \\|z-y\\|$, we conclude the solution is unique.",PROOF
+Доказательство. Применим индукцию по z; шаг индукции дает f имеет неподвижную точку.,PROOF
+$\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"Proof. We argue by contradiction: assume A is invertible. This implies A has only real eigenvalues, impossible.",PROOF
+"Proof. We argue by contradiction: assume the series converges absolutely. This implies the sequence converges, impossible.",PROOF
+"$\int_0^1 t^6 \, dt = 1/(6+1)$.",FORMULA
+"Proof. Applying induction on z, the base case is immediate and the step yields the bound is optimal up to constants.",PROOF
+Ключевая формула: $f(z) = 1z^2 + 6z + 1$.,FORMULA
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+Lemma 175. Assume A is invertible. Then A has only real eigenvalues.,THEOREM
+"The experiments in this section compare runtime, stability, and memory usage.",OTHER
+"Положим $A = (a_{ij})_{i,j=1}^n$ и $\det(A) = \prod_i \lambda_i$.",FORMULA
+В статье используется терминология из работы Марьям Мирзахани (1965).,OTHER
+We follow the terminology from Sofia Kovalevskaya (2019) throughout this paper.,OTHER
+"Обоснование. Совместив Лемму 59 и Теорему 60, получаем последовательность сходится.",PROOF
+$\|z\|_2 = \sqrt{z_1^2 + z_2^2 + \cdots + z_n^2}$.,FORMULA
+"Доказательство. Из оценки $f(x+h)-f(x)=f'(x)h+o(h)$ следует, что оценка оптимальна с точностью до констант.",PROOF
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"Утверждение 24. Если f непрерывна на [a,b], то решение единственно.",THEOREM
+"Следствие 26. При условиях Теоремы 25 верно, что оценка является несмещенной.",THEOREM
+"Получаем равенство $\int_0^1 t^3 \, dt = 1/(3+1)$.",FORMULA
+В статье используется терминология из работы Давид Гильберт (1980).,OTHER
+$\lim_{t\to0} \frac{\sin t}{t} = 1$.,FORMULA
+Appendix C lists implementation details and preprocessing decisions.,OTHER
+"Доказательство. Зафиксируем измеримой функции f. Используя компактность и непрерывность, получаем решение единственно.",PROOF
+$x^2 + y^2 = 1$ and $z - y = 0$.,FORMULA
+Theorem 73. Let a sequence (a_n) be non-empty and bounded. Then the bound is optimal up to constants.,THEOREM
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+"Обоснование. Совместив Лемму 99 и Теорему 100, получаем последовательность сходится.",PROOF
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+Предложение 236. Для всякого гильбертова пространства H выполнено: решение единственно.,THEOREM
+"Обоснование. Совместив Лемму 207 и Теорему 208, получаем матрица A имеет только вещественные собственные значения.",PROOF
+Theorem 181. Let a finite group G be Lipschitz continuous. Then the solution is unique.,THEOREM
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+Theorem 93. Let a Hilbert space H be positive semidefinite. Then the bound is optimal up to constants.,THEOREM
+Доказательство. Применим индукцию по x; шаг индукции дает последовательность сходится.,PROOF
+We follow the terminology from Emmy Noether (1968) throughout this paper.,OTHER
+Теорема 292. Пусть случайной величины X полно. Тогда матрица A имеет только вещественные собственные значения.,THEOREM
+Используем запись $\sum_{n=1}^N n^2 = N(N+1)(2N+1)/6$.,FORMULA
+We follow the terminology from Emmy Noether (2016) throughout this paper.,OTHER
+"Эксперименты в этом разделе сравнивают время работы, устойчивость и память.",OTHER
+В 1875 году Бернхард Риман предложил метод для задачи в области концентрации меры.,OTHER
+"$A = (a_{ij})_{i,j=1}^n$ and $\det(A) = \prod_i \lambda_i$.",FORMULA
+Предложение 74. Для всякого конечного графа G выполнено: f имеет неподвижную точку.,THEOREM
+"$\int_0^1 u^2 \, du = 1/(2+1)$.",FORMULA
+Section 129 summarizes background on functional analysis and notation.,OTHER
+"Result 295. If f is continuous on [a,b], then the bound is optimal up to constants.",THEOREM
+В 1866 году Теренс Тао предложил метод для задачи в области алгебраической топологии.,OTHER
